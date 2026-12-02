@@ -17,4 +17,5 @@ Alih-alih joke salju/dingin/ikan yang sudah basi, pitch ini menjual es sebagai
 aksesoris fashion dan simbol status: penguin yang tampak seperti pelayan
 berjas tuksedo bisa naik kelas menjadi "pemilik restoran" hanya dengan
 cufflink es. Ada alasan konkret untuk membeli (status), twist yang tajam
-(waiter → owner), dan tetap ringkas dalam satu baris.
+(waiter → owner), dan tetap ringkas dalam satu baris. Esnya bukan kebutuhan —
+esnya pernyataan.
